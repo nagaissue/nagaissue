@@ -16,6 +16,6 @@
 
 [![C Sharp, Unity](https://skillicons.dev/icons?i=cs,unity)](https://skillicons.dev)
 
-## チャレンジ
+## 勉強/チャレンジ
 
-[![JavaScript, Docker](https://skillicons.dev/icons?i=js,docker)](https://skillicons.dev)
+[![Java, JavaScript, Docker, React](https://skillicons.dev/icons?i=java,js,docker,react)](https://skillicons.dev)
