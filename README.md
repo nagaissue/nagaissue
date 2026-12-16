@@ -2,7 +2,7 @@
 
 ## 息をするように使ってるやつ
 
-[![Markdown, Git, GitHub, VS Code](https://skillicons.dev/icons?i=md,github,vscode)](https://skillicons.dev)
+[![Markdown, Git, GitHub, VS Code, Discord](https://skillicons.dev/icons?i=md,git,github,vscode,discord)](https://skillicons.dev)
 
 ## ブログ執筆
 
@@ -18,4 +18,4 @@
 
 ## 勉強/チャレンジ
 
-[![Java, JavaScript, Docker, React](https://skillicons.dev/icons?i=java,js,docker,react)](https://skillicons.dev)
+[![Java, JavaScript, Docker, React, Blender](https://skillicons.dev/icons?i=java,js,docker,react,blender)](https://skillicons.dev)
