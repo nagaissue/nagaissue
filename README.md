@@ -2,7 +2,7 @@
 
 ## 息をするように使ってるやつ
 
-[![Markdown, Git, GitHub, VS Code, Discord](https://skillicons.dev/icons?i=md,git,github,vscode,discord)](https://skillicons.dev)
+[![Markdown, Git, GitHub, VS Code, Notion, Discord, Gmail, Instagram](https://skillicons.dev/icons?i=md,git,github,vscode,notion,discord,instagram)](https://skillicons.dev)
 
 ## ブログ執筆
 
