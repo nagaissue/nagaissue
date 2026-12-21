@@ -6,7 +6,7 @@
 
 ## ブログ執筆
 
-[![Astro, Cloudflare, GitHub, VS Code](https://skillicons.dev/icons?i=astro,cloudflare,github,vscode)](https://skillicons.dev)
+[![Astro, Cloudflare, Git, GitHub, VS Code](https://skillicons.dev/icons?i=astro,cloudflare,git,github,vscode)](https://skillicons.dev)
 
 ## クラウドコンピューティング
 
