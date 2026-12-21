@@ -14,7 +14,7 @@
 
 ## ゲーム制作
 
-[![C Sharp, Unity](https://skillicons.dev/icons?i=cs,unity)](https://skillicons.dev)
+[![C Sharp, Unity, VS Code](https://skillicons.dev/icons?i=cs,unity,vscode)](https://skillicons.dev)
 
 ## 勉強/チャレンジ
 
